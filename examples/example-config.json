@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "intelligent-memory": {
+      "command": "python",
+      "args": [
+        "/path/to/intelligent-memory-server/server.py"
+      ]
+    }
+  }
+}
